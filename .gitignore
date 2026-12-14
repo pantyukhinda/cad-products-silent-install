@@ -1,0 +1,6 @@
+# Private deployment config: real licence keys and internal share paths.
+# `deploy.config.example.json` is the committed template.
+deploy.config.json
+
+# Runtime output (created by the scripts)
+logs/
